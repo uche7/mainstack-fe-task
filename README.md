@@ -1,36 +1,178 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mainstack Frontend Engineering Task
+
+A modern financial dashboard built with Next.js, TypeScript, and Tailwind CSS.
+
+## Features
+
+- **Responsive Dashboard**: Clean, modern UI with mobile-first design
+- **Real-time Data**: Fetches user, wallet, and transaction data from API
+- **Interactive Charts**: Revenue trends visualization using Recharts
+- **Transaction Management**: View, filter, and export transaction data
+- **Type Safety**: Full TypeScript implementation
+- **Unit Tests**: Comprehensive test coverage for components
+
+## Tech Stack
+
+- **Framework**: Next.js 15.5.6
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Charts**: Recharts
+- **Icons**: Lucide React
+- **Testing**: Jest + React Testing Library
+- **HTTP Client**: Axios
+
+## API Endpoints
+
+The application integrates with the following endpoints:
+- `GET /user` - Retrieve user data
+- `GET /wallet` - Retrieve wallet data  
+- `GET /transactions` - Retrieve all transactions
+
+Base URL: `https://fe-task-api.mainstack.io`
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
 
+- Node.js 18+ 
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd mainstack-fe-task
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Run the development server:
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Learn More
+### Available Scripts
 
-To learn more about Next.js, take a look at the following resources:
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run test` - Run unit tests
+- `npm run lint` - Run ESLint
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/                 # Next.js app directory
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Home page
+├── components/         # React components
+│   ├── ui/            # Reusable UI components
+│   ├── Dashboard.tsx  # Main dashboard component
+│   ├── Navigation.tsx # Navigation bar
+│   ├── RevenueChart.tsx # Revenue chart component
+│   └── Transactions.tsx # Transactions list
+├── services/          # API services
+│   └── api.ts        # API client
+├── types/            # TypeScript type definitions
+│   └── index.ts     # API response types
+└── __tests__/       # Unit tests
+    ├── Button.test.tsx
+    └── Navigation.test.tsx
+```
 
-## Deploy on Vercel
+## Key Components
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Dashboard
+- Displays user welcome message
+- Shows available balance with withdraw button
+- Financial metrics (ledger balance, total payout, etc.)
+- Interactive revenue chart
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Navigation
+- Responsive navigation bar
+- Active state highlighting
+- Mobile-friendly menu
+- User profile section
+
+### Transactions
+- Transaction list with filtering
+- Export functionality (CSV)
+- Responsive design
+- Error handling
+
+## Testing
+
+The project includes comprehensive unit tests:
+
+```bash
+npm test
+```
+
+Tests cover:
+- Component rendering
+- User interactions
+- API service functionality
+- Responsive behavior
+
+## Deployment
+
+### Vercel (Recommended)
+
+1. Push your code to GitHub
+2. Connect your repository to Vercel
+3. Deploy automatically
+
+### Manual Deployment
+
+1. Build the application:
+```bash
+npm run build
+```
+
+2. Start the production server:
+```bash
+npm run start
+```
+
+## Design Implementation
+
+The application faithfully implements the provided Figma design with:
+- Pixel-perfect UI components
+- Consistent color scheme (black, white, gray, orange accent)
+- Responsive breakpoints
+- Modern typography
+- Smooth animations and transitions
+
+## Performance Optimizations
+
+- Server-side rendering with Next.js
+- Optimized bundle size
+- Lazy loading for charts
+- Efficient API calls with error handling
+- Responsive images and icons
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests for new functionality
+5. Submit a pull request
+
+## License
+
+This project is part of the Mainstack Frontend Engineering Task.
